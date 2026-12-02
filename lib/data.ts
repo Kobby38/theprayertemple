@@ -171,3 +171,9 @@ export const testimonials: Testimonial[] = [
     role: "Midnight Cry",
   },
 ];
+  {
+    quote:
+      "The Prayer Temple has rekindled a fire in me. My whole family has benefited immensely from this altar and I am grateful to Prophetess Abena Hackman for answering the call.",
+    name: "Nana Akua",
+    role: "The Prayer Temple",
+  },
