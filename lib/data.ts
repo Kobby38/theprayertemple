@@ -191,6 +191,36 @@ export const events: ChurchEvent[] = [
         height: 1080,
       },
     ],
+    videos: [
+      {
+        src: "/videos/events/christmas-to-remember/christmas-video-01.mp4",
+        poster: "/videos/events/christmas-to-remember/christmas-video-01.jpg",
+        title: "Everyone together for a group photo",
+        width: 1024,
+        height: 576,
+      },
+      {
+        src: "/videos/events/christmas-to-remember/christmas-video-02.mp4",
+        poster: "/videos/events/christmas-to-remember/christmas-video-02.jpg",
+        title: "Dancing with the children",
+        width: 360,
+        height: 640,
+      },
+      {
+        src: "/videos/events/christmas-to-remember/christmas-video-03.mp4",
+        poster: "/videos/events/christmas-to-remember/christmas-video-03.jpg",
+        title: "Serving Christmas lunch",
+        width: 360,
+        height: 640,
+      },
+      {
+        src: "/videos/events/christmas-to-remember/christmas-video-04.mp4",
+        poster: "/videos/events/christmas-to-remember/christmas-video-04.jpg",
+        title: "Music, games and time together",
+        width: 360,
+        height: 640,
+      },
+    ],
   },
 ];
 
