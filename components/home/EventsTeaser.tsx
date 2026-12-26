@@ -2,10 +2,10 @@ import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { EventCard } from "@/components/EventCard";
-import { events } from "@/lib/data";
+import { upcomingEvents } from "@/lib/data";
 
 export function EventsTeaser() {
-  const upcoming = events.slice(0, 3);
+  const upcoming = upcomingEvents.slice(0, 3);
   return (
     <section className="relative bg-sand py-28">
       <div className="mx-auto max-w-7xl px-6 lg:px-10">

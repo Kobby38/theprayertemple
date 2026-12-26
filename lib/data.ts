@@ -143,7 +143,59 @@ export const events: ChurchEvent[] = [
     details:
       "Join us for our Ghana Annual Residential Conference, August 20 to 22, 2027. Full itinerary and accommodation details will follow closer to the date.",
   },
+  {
+    slug: "christmas-to-remember",
+    title: "Christmas to Remember",
+    date: "2026-12-26",
+    location: "Teshie Nungua, Ghana",
+    category: "Orphanage visit",
+    summary: "Our Christmas visit to an orphanage at Teshie Nungua.",
+    details:
+      "On 26 December 2026, we visited an orphanage at Teshie Nungua for a Christmas to Remember. Here are some moments from the day.",
+    past: true,
+    photos: [
+      {
+        src: "/images/events/christmas-to-remember/christmas-01.jpg",
+        alt: "Seven members of the group posing together under a canopy decorated with red, green and white balloons",
+        width: 1080,
+        height: 810,
+      },
+      {
+        src: "/images/events/christmas-to-remember/christmas-02.jpg",
+        alt: "Two women smiling arm in arm in front of the Christmas balloons",
+        width: 810,
+        height: 1080,
+      },
+      {
+        src: "/images/events/christmas-to-remember/christmas-03.jpg",
+        alt: "Two women posing together, one holding up a peace sign",
+        width: 810,
+        height: 1080,
+      },
+      {
+        src: "/images/events/christmas-to-remember/christmas-04.jpg",
+        alt: "Two women in sunglasses standing together at the Christmas gathering",
+        width: 810,
+        height: 1080,
+      },
+      {
+        src: "/images/events/christmas-to-remember/christmas-05.jpg",
+        alt: "Two women laughing together beside the balloon garland",
+        width: 810,
+        height: 1080,
+      },
+      {
+        src: "/images/events/christmas-to-remember/christmas-06.jpg",
+        alt: "Two women smiling side by side at the Christmas gathering",
+        width: 810,
+        height: 1080,
+      },
+    ],
+  },
 ];
+
+export const upcomingEvents = events.filter((e) => !e.past);
+export const pastEvents = events.filter((e) => e.past);
 
 export const testimonials: Testimonial[] = [
   {

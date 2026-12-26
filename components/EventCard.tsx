@@ -48,9 +48,11 @@ export function EventCard({ event, index = 0 }: { event: ChurchEvent; index?: nu
             {event.title}
           </h3>
           <div className="mt-2 flex flex-wrap gap-x-5 gap-y-1 text-sm text-navy-900/55">
-            <span className="flex items-center gap-1.5">
-              <Clock size={14} /> {event.time}
-            </span>
+            {event.time && (
+              <span className="flex items-center gap-1.5">
+                <Clock size={14} /> {event.time}
+              </span>
+            )}
             <span className="flex items-center gap-1.5">
               <MapPin size={14} /> {event.location}
             </span>

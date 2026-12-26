@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowLeft, Calendar, Clock, MapPin } from "lucide-react";
@@ -59,9 +60,11 @@ export default async function EventDetailPage(
           <span className="flex items-center gap-2">
             <Calendar size={16} /> {eventDate}
           </span>
-          <span className="flex items-center gap-2">
-            <Clock size={16} /> {event.time}
-          </span>
+          {event.time && (
+            <span className="flex items-center gap-2">
+              <Clock size={16} /> {event.time}
+            </span>
+          )}
           <span className="flex items-center gap-2">
             <MapPin size={16} /> {event.location}
           </span>
@@ -71,9 +74,29 @@ export default async function EventDetailPage(
           {event.details}
         </p>
 
-        <div className="mt-10">
-          <Button href="/contact">Get in touch to RSVP</Button>
-        </div>
+        {event.photos && (
+          <div className="mt-10 grid grid-cols-1 gap-4 sm:grid-cols-2">
+            {event.photos.map((photo) => (
+              <Image
+                key={photo.src}
+                src={photo.src}
+                alt={photo.alt}
+                width={photo.width}
+                height={photo.height}
+                sizes="(min-width: 768px) 720px, 100vw"
+                className={`h-auto w-full rounded-2xl ${
+                  photo.width > photo.height ? "sm:col-span-2" : ""
+                }`}
+              />
+            ))}
+          </div>
+        )}
+
+        {!event.past && (
+          <div className="mt-10">
+            <Button href="/contact">Get in touch to RSVP</Button>
+          </div>
+        )}
       </div>
     </section>
   );
