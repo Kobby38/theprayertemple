@@ -13,15 +13,6 @@ export type ChurchEvent = {
   /** Set once an event has taken place: lists it under "Past events" and hides the RSVP button. */
   past?: boolean;
   photos?: EventPhoto[];
-  videos?: EventVideo[];
-};
-
-export type EventVideo = {
-  src: string;
-  poster: string;
-  title: string;
-  width: number;
-  height: number;
 };
 
 export type EventPhoto = {

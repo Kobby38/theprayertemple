@@ -92,38 +92,6 @@ export default async function EventDetailPage(
           </div>
         )}
 
-        {event.videos && (
-          <div className="mt-14">
-            <h2 className="text-3xl font-extrabold tracking-tight text-navy-900">
-              Videos
-            </h2>
-            <div className="mt-6 grid grid-cols-1 gap-x-4 gap-y-8 sm:grid-cols-3">
-              {event.videos.map((video) => (
-                <figure
-                  key={video.src}
-                  className={video.width > video.height ? "sm:col-span-3" : ""}
-                >
-                  <video
-                    controls
-                    playsInline
-                    preload="none"
-                    poster={video.poster}
-                    width={video.width}
-                    height={video.height}
-                    aria-label={video.title}
-                    className="h-auto w-full rounded-2xl bg-navy-900"
-                  >
-                    <source src={video.src} type="video/mp4" />
-                  </video>
-                  <figcaption className="mt-3 text-sm font-medium text-navy-900/70">
-                    {video.title}
-                  </figcaption>
-                </figure>
-              ))}
-            </div>
-          </div>
-        )}
-
         {!event.past && (
           <div className="mt-10">
             <Button href="/contact">Get in touch to RSVP</Button>
