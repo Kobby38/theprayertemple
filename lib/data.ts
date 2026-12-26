@@ -147,13 +147,19 @@ export const events: ChurchEvent[] = [
     slug: "christmas-to-remember",
     title: "Christmas to Remember",
     date: "2026-12-26",
-    location: "Teshie Nungua, Ghana",
+    location: "Dream Africa Care Foundation, Teshie Nungua, Ghana",
     category: "Orphanage visit",
-    summary: "Our Christmas visit to an orphanage at Teshie Nungua.",
+    summary: "Our Christmas visit to Dream Africa Care Foundation, an orphanage at Teshie Nungua.",
     details:
-      "On 26 December 2026, we visited an orphanage at Teshie Nungua for a Christmas to Remember. Here are some moments from the day.",
+      "On 26 December 2026, we visited Dream Africa Care Foundation, an orphanage at Teshie Nungua, for a Christmas to Remember. Here are some moments from the day.",
     past: true,
     photos: [
+      {
+        src: "/images/events/christmas-to-remember/christmas-07.jpg",
+        alt: "The Prayer Temple team with the children and staff of Dream Africa Care Foundation in front of Christmas balloons",
+        width: 1200,
+        height: 671,
+      },
       {
         src: "/images/events/christmas-to-remember/christmas-01.jpg",
         alt: "Seven members of the group posing together under a canopy decorated with red, green and white balloons",
